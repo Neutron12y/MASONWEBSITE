@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-spacing: border-box;
+}
+
+html {
+    font-style: 'roboto', Sans-serif;
+}
+
+body {
+text-color: rgb(0, 26, 255);
+background-color: rgba(20, 15, 15, 0.541);
+}
+
+.container {
+     border: 3px block darkblue;}
